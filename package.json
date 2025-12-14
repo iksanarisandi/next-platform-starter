@@ -11,12 +11,19 @@
   },
   "dependencies": {
     "@netlify/blobs": "^10.4.3",
+    "@types/node": "^25.0.2",
+    "@types/react": "^19.2.7",
     "blobshape": "^1.0.0",
     "bright": "^1.0.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.561.0",
     "markdown-to-jsx": "^7.7.16",
     "next": "^16.0.8",
     "react": "19.2.1",
     "react-dom": "19.2.1",
+    "tailwind-merge": "^3.4.0",
+    "typescript": "^5.9.3",
     "unique-names-generator": "^4.7.1"
   },
   "devDependencies": {
